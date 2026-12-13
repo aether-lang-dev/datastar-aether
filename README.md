@@ -14,13 +14,13 @@ offline and over HTTP against the upstream runner.
 
 ## Quick start
 
-You need [Aether](https://github.com/aether-lang-dev/aether) 0.984.0 or later
+You need [Aether](https://github.com/aether-lang-dev/aether) 0.985.0 or later
 and a C compiler. If you don't have `ae` yet, this installs a prebuilt release
 into `~/.local`:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/aether-lang-dev/aether/main/get.sh \
-  | sh -s -- v0.984.0
+  | sh -s -- v0.985.0
 ```
 
 Then make a project and add the SDK:
@@ -55,7 +55,7 @@ terms — see [LICENSE](LICENSE).
 
 ## Requirements
 
-Aether **0.984.0** — pinned in [`ci/versions.env`](ci/versions.env), the
+Aether **0.985.0** — pinned in [`ci/versions.env`](ci/versions.env), the
 single place to bump — plus `contrib.tinyweb` for routing (it ships with a
 standard Aether install). The SDK itself depends on nothing but the stdlib.
 Verified on 0.984.0 (2026-12-12): the conformance, unit, streaming and TLS
